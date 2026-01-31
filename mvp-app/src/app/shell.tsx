@@ -3,10 +3,11 @@ import { Outlet, NavLink } from "react-router-dom";
 const navItems = [
   { label: "Home", to: "/", enabled: true },
   { label: "Playbook", to: "/playbook", enabled: true },
-  { label: "Team Chat", to: "/chat", enabled: false },
-  { label: "Depth Chart", to: "/depth-chart", enabled: false },
-  { label: "Schedule", to: "/schedule", enabled: false },
-  { label: "Film", to: "/film", enabled: false },
+  { label: "Coach Tools", to: "/coach-tools", enabled: true },
+  { label: "Schedule", to: "/schedule", enabled: true },
+  { label: "Depth Chart", to: "/depth", enabled: true },
+  { label: "Team", to: "/team", enabled: true },
+  { label: "Film", to: "/film", enabled: true },
 ];
 
 const linkBase =
